@@ -1,0 +1,22 @@
+# Python / Django
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Django static/media
+/media/
+staticfiles/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# Node / Vue
+node_modules/
+dist/
